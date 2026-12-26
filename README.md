@@ -2,7 +2,7 @@
 
 LonelyCloud Labs · Compliance
 
-Initial link index as of 2026-12-26: 20 records, 11 jurisdictions, 12 authorities, 7 law entries (including two official regulator overviews rather than full statutes), one official notice. It is neither a comprehensive legal database nor legal advice. Dates indicate their explicit roles; no unknown dates are inferred.
+Directory edition 2 as of 2026-12-26: 30 records, 17 jurisdictions, 16 authorities, 13 law entries (including two regulator overviews and one government overview rather than full statutes), one official notice. All initial 20 link records retained, 10 independent records added. It is neither a comprehensive legal database nor legal advice. Dates indicate their explicit roles; no unknown dates are inferred.
 
 This public mirror contains the static bilingual directory and downloadable factual link metadata only. It does not reproduce official documents, third-party material, private research data or individual case subjects. Every record identifies an official publisher, link, verification date and reuse scope. The Hainan notice links to the same official notice in LonelyCloud Dispatch; it is not a case merger.
 
