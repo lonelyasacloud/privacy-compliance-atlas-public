@@ -1,15 +1,16 @@
 {
   "coverage": {
     "batch_2_new_records": 10,
+    "batch_3_new_records": 5,
     "by_kind": {
       "authority": 16,
-      "law": 13,
+      "law": 18,
       "notice": 1
     },
-    "jurisdictions": 17,
-    "new_records": 21,
+    "jurisdictions": 18,
+    "new_records": 26,
     "original_records_retained": 9,
-    "records": 30
+    "records": 35
   },
   "crosswalks": [
     {
@@ -602,14 +603,15 @@
     },
     {
       "dates": {
-        "date_note": "Read together with amending Law 21.719 and its transitional provisions; this link is not a current consolidated compliance opinion."
+        "date_note": "截至 2026-12-26，21.719 的第1至3条实质修订尚未生效；未来版本另见 https://www.bcn.cl/leychile/navegar?idNorma=141599&idVersion=2027-10-15 / Substantive amendments under Law 21.719 arts. 1–3 are not yet in force as of 2026-12-26; separately linked future text.",
+        "stage": "现行基础法律 / underlying law before substantive amendments"
       },
       "id": "cl-privacy-law-19628",
       "jurisdiction_id": "CL",
       "kind": "law",
       "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=141599",
       "region_group": "Latin America",
-      "related_atlas_id": null,
+      "related_atlas_id": "cl-data-protection-law-21719",
       "reuse_evidence_url": "https://www.bcn.cl/portal/api-servicios/servicio/ObtenerNoticiaPorIdNoticiaHTML?id=contenidos-web-de-la-bcn-con-derechos-de-uso-liberados",
       "reuse_note": "BCN website reuse notice limits content reuse to non-commercial uses with attribution; no source text copied.",
       "reuse_scope": "link_only_factual_metadata_no_source_body",
@@ -617,20 +619,25 @@
       "reviewed_on": "2026-12-26",
       "source_publisher": "Biblioteca del Congreso Nacional de Chile",
       "source_type": "statute_text",
-      "title_en": "Chile Law 19.628 on private life protection · underlying legislation",
-      "title_zh": "智利第19.628号隐私法 · 基础法律",
+      "title_en": "Chile Law 19.628 on private life protection · current underlying law",
+      "title_zh": "智利第19.628号隐私法 · 现行基础法律",
       "verification": "official_link_verified"
     },
     {
       "dates": {
-        "date_note": "Amends Law 19.628; transitional commencement rule; no date assertion in this release."
+        "date_note": "过渡期条款另行适用；不据此认定监管机构已正式全面运作。旧摘要不得作为生效依据。 / Preparatory provisions distinct; no claim of operational DPA; supersedes stale summary date.",
+        "effective_at": "2027-10-15",
+        "effective_at_role": "21.855唯一条款第2项修订第1过渡条款：19.628、20.285、19.496三部法律的实质修订 / 21.855 sole article item 2 amends first transitional article; substantive amendments to three laws only",
+        "published_at": "2024-12-13",
+        "published_at_role": "官方公报公布 / Official Gazette publication",
+        "stage": "已公布，实质修订待生效 / published; substantive amendments not yet effective"
       },
       "id": "cl-data-protection-law-21719",
       "jurisdiction_id": "CL",
       "kind": "law",
-      "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
+      "official_url": "https://www.bcn.cl/leychile/navegar?i=1209272",
       "region_group": "Latin America",
-      "related_atlas_id": null,
+      "related_atlas_id": "cl-data-protection-amendment-21855",
       "reuse_evidence_url": "https://www.bcn.cl/portal/api-servicios/servicio/ObtenerNoticiaPorIdNoticiaHTML?id=contenidos-web-de-la-bcn-con-derechos-de-uso-liberados",
       "reuse_note": "BCN website reuse notice limits content reuse to non-commercial uses with attribution; no source text copied.",
       "reuse_scope": "link_only_factual_metadata_no_source_body",
@@ -641,9 +648,137 @@
       "title_en": "Chile Law 21.719 on personal data protection and processing",
       "title_zh": "智利第21.719号个人数据保护改革法",
       "verification": "official_link_verified"
+    },
+    {
+      "dates": {
+        "date_note": "唯一条款第2项将21.719第1过渡条款的实质修订生效日调整为2027-10-15；同一法律链，不重复计作独立义务。 / Changes substantive commencement of 21.719 to 2027-10-15; not a separate duty.",
+        "published_at": "2026-11-23",
+        "published_at_role": "官方公报公布 / Official Gazette publication",
+        "stage": "已公布修订文件 / published amending instrument"
+      },
+      "id": "cl-data-protection-amendment-21855",
+      "jurisdiction_id": "CL",
+      "kind": "law",
+      "official_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf#page=1",
+      "region_group": "Latin America",
+      "related_atlas_id": "cl-data-protection-law-21719",
+      "reuse_evidence_url": null,
+      "reuse_note": "Official government publisher; attribution retained; link and factual metadata only. No source body or third-party material copied.",
+      "reuse_scope": "link_only_factual_metadata_no_source_body",
+      "reuse_status": "link_only_rights_unconfirmed",
+      "reviewed_on": "2026-12-26",
+      "source_publisher": "Diario Oficial de la República de Chile",
+      "source_type": "statute_text",
+      "title_en": "Chile Law 21.855 · amendment to 21.719 (not an independent new obligation)",
+      "title_zh": "智利第21.855号法律 · 修订21.719（非独立义务）",
+      "verification": "official_link_verified"
+    },
+    {
+      "dates": {
+        "date_note": "第33(2)条涉及指定合格人员、部门或外聘服务；第38(2)–(3)条对小型、初创、个体及微型经营主体设有条件性例外，不可一概豁免。 / Art. 33(2) qualified person/unit or external service; Art. 38(2)–(3) conditional exceptions. 政府登记214590 / official register 214590.",
+        "effective_at": "2026-01-01",
+        "effective_at_role": "法律第38(1)条 / Article 38(1)",
+        "instrument_date": "2025-06-26",
+        "instrument_date_role": "国会通过 / National Assembly adoption",
+        "stage": "已生效 / in force"
+      },
+      "id": "vn-pdpl-91-2025-qh15",
+      "jurisdiction_id": "VN",
+      "kind": "law",
+      "official_url": "https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578.htm",
+      "region_group": "Asia",
+      "related_atlas_id": null,
+      "reuse_evidence_url": null,
+      "reuse_note": "Official government publisher; attribution retained; link and factual metadata only. No source body or third-party material copied.",
+      "reuse_scope": "link_only_factual_metadata_no_source_body",
+      "reuse_status": "link_only_rights_unconfirmed",
+      "reviewed_on": "2026-12-26",
+      "source_publisher": "Vietnam Government Official Gazette",
+      "source_type": "gazette_text",
+      "title_en": "Vietnam Personal Data Protection Law 91/2025/QH15",
+      "title_zh": "越南个人数据保护法 91/2025/QH15",
+      "verification": "official_link_verified"
+    },
+    {
+      "dates": {
+        "date_note": "与392/2026/NĐ-CP第七章合读；并非被全面替代。 / Read with Chapter VII of Decree 392/2026; not wholly replaced.",
+        "effective_at": "2026-01-01",
+        "effective_at_role": "官方公报生效日 / gazette effective date",
+        "instrument_date": "2025-12-31",
+        "instrument_date_role": "政府制定 / government issuance",
+        "stage": "已生效，部分条文经392修订 / in force as partly amended by 392"
+      },
+      "id": "vn-decree-356-2025-nd-cp",
+      "jurisdiction_id": "VN",
+      "kind": "law",
+      "official_url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-356-2025-nd-cp-468371.htm",
+      "region_group": "Asia",
+      "related_atlas_id": "vn-pdpl-91-2025-qh15",
+      "reuse_evidence_url": null,
+      "reuse_note": "Official government publisher; attribution retained; link and factual metadata only. No source body or third-party material copied.",
+      "reuse_scope": "link_only_factual_metadata_no_source_body",
+      "reuse_status": "link_only_rights_unconfirmed",
+      "reviewed_on": "2026-12-26",
+      "source_publisher": "Vietnam Government Official Gazette",
+      "source_type": "gazette_text",
+      "title_en": "Vietnam Decree 356/2025/NĐ-CP · PDPL implementation",
+      "title_zh": "越南第356/2025/NĐ-CP号法令 · 个人数据保护法实施细则",
+      "verification": "official_link_verified"
+    },
+    {
+      "dates": {
+        "date_note": "第七章部分修订356/2025；其他修订与行政程序及经营条件相关，非全面替换。 / Chapter VII partly amends 356/2025; wider administrative and business-condition changes, not wholesale replacement.",
+        "effective_at": "2026-11-15",
+        "effective_at_role": "官方公报生效日 / gazette effective date",
+        "instrument_date": "2026-10-20",
+        "instrument_date_role": "政府制定 / government issuance",
+        "stage": "已生效修订文件 / amendment in force"
+      },
+      "id": "vn-decree-392-2026-nd-cp",
+      "jurisdiction_id": "VN",
+      "kind": "law",
+      "official_url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-392-2026-nd-cp-470847.htm",
+      "region_group": "Asia",
+      "related_atlas_id": "vn-decree-356-2025-nd-cp",
+      "reuse_evidence_url": null,
+      "reuse_note": "Official government publisher; attribution retained; link and factual metadata only. No source body or third-party material copied.",
+      "reuse_scope": "link_only_factual_metadata_no_source_body",
+      "reuse_status": "link_only_rights_unconfirmed",
+      "reviewed_on": "2026-12-26",
+      "source_publisher": "Vietnam Government Official Gazette",
+      "source_type": "gazette_text",
+      "title_en": "Vietnam Decree 392/2026/NĐ-CP · partial amendment to 356/2025",
+      "title_zh": "越南第392/2026/NĐ-CP号法令 · 部分修订356/2025",
+      "verification": "official_link_verified"
+    },
+    {
+      "dates": {
+        "date_note": "仅登记信息已核验，全文未核；独立于91/2025个人数据保护法，不将后者第33(2)条归于此法。 / Metadata only; full text pending; separate instrument from PDPL 91/2025; no attribution of PDPL Art.33(2).",
+        "effective_at": "2027-07-01",
+        "effective_at_role": "官方登记生效日 / register effective date",
+        "instrument_date": "2026-11-20",
+        "instrument_date_role": "官方登记国会通过日期 / National Assembly adoption in register",
+        "stage": "已通过，待生效；仅登记核验 / adopted, future effect; registry only"
+      },
+      "id": "vn-data-security-law-39-2026-qh16",
+      "jurisdiction_id": "VN",
+      "kind": "law",
+      "official_url": "https://vanban.chinhphu.vn/?classid=1&docid=220652&orggroupid=1&pageid=27160",
+      "region_group": "Asia",
+      "related_atlas_id": null,
+      "reuse_evidence_url": null,
+      "reuse_note": "Official government publisher; attribution retained; link and factual metadata only. No source body or third-party material copied.",
+      "reuse_scope": "link_only_factual_metadata_no_source_body",
+      "reuse_status": "link_only_rights_unconfirmed",
+      "reviewed_on": "2026-12-26",
+      "source_publisher": "Vietnam Government legal document register",
+      "source_type": "official_register",
+      "title_en": "Vietnam Data Security Law 39/2026/QH16 · official register (full text pending)",
+      "title_zh": "越南数据安全法 39/2026/QH16 · 官方登记（全文待核）",
+      "verification": "official_register_verified_fulltext_pending"
     }
   ],
   "schema_version": "atlas-public-link-index/v0.3",
-  "scope": "30_independent_official_link_records_second_directory_not_complete",
+  "scope": "35_independent_official_link_records_third_directory_not_complete",
   "source_rechecked_on": "2026-12-26"
 }
