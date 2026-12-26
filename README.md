@@ -2,7 +2,7 @@
 
 LonelyCloud Labs · Compliance
 
-Directory edition 3 as of 2026-12-26: 35 records, 18 jurisdictions, 16 authorities, 18 legal-instrument entries (three overviews and one official registry-only entry), one official notice. All prior IDs retained; two Chile records updated; five new entries include amendment documents rather than independent obligations. It is neither a comprehensive legal database nor legal advice. Dates indicate their explicit roles; no unknown dates are inferred.
+Directory edition 4 as of 2026-12-26: 42 records, 21 jurisdictions (including subnational jurisdictions), 19 authorities, 22 legal-instrument entries (three overviews and one official registry-only entry), one official notice. All 35 prior records retained unchanged; seven added for Singapore, Malaysia and California, including an amendment instrument rather than an independent obligation. A source version date is not an instrument’s initial commencement. It is neither a comprehensive legal database nor legal advice. Dates indicate their explicit roles; no unknown dates are inferred.
 
 This public mirror contains the static bilingual directory and downloadable factual link metadata only. It does not reproduce official documents, third-party material, private research data or individual case subjects. Every record identifies an official publisher, link, verification date and reuse scope. The Hainan notice links to the same official notice in LonelyCloud Dispatch; it is not a case merger.
 
